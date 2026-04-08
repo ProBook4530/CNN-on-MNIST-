@@ -1,0 +1,5 @@
+{
+  "name": "CBSE Book Detector",
+  "description": "AI-powered detection for CBSE Class 11th textbooks using Gemini Vision.",
+  "requestFramePermissions": ["camera"]
+}
